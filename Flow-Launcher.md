@@ -1,1 +1,1 @@
-Welcome to the Flow Launcher wiki!
+Welcome to the launcher's wiki!
