@@ -45,8 +45,8 @@
 
 ### `Flow.Launcher.ShowMsg`
 
-- `title`, string(path)
-- `sub_title`, string(path)
+- `title`, string
+- `sub_title`, string
 - `ico_path`, string(path)
 
 ```JSON
