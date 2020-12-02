@@ -1,3 +1,5 @@
+API is located [here](https://github.com/Flow-Launcher/Flow.Launcher.JsonRPC.Python/blob/master/flowlauncher/FlowLauncherAPI.py)
+
 ## API List
 
 - `Flow.Launcher.ChangeQuery`: change flow launcher query
