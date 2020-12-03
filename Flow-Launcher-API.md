@@ -1,17 +1,22 @@
-API is located [here](https://github.com/Flow-Launcher/Flow.Launcher.JsonRPC.Python/blob/master/flowlauncher/FlowLauncherAPI.py)
+API is located [here](https://github.com/Flow-Launcher/Flow.Launcher/blob/master/Flow.Launcher.Plugin/IPublicAPI.cs)
 
 ## API List
 
 - `Flow.Launcher.ChangeQuery`: change flow launcher query
+- `Flow.Launcher.RestartApp`: restart Flow Launcher
+- `Flow.Launcher.SaveAppAllSettings`: save all Flow Launcher settings
+- `Flow.Launcher.CheckForNewUpdate`: check for new Flow Launcher update
 - `Flow.Launcher.ShellRun`: run shell commands
 - `Flow.Launcher.CloseApp`: close flow launcher
 - `Flow.Launcher.HideApp`: hide flow launcher
 - `Flow.Launcher.ShowApp`: show flow launcher
 - `Flow.Launcher.ShowMsg`: show messagebox
+- `Flow.Launcher.GetTranslation`:  get translation of current language
 - `Flow.Launcher.OpenSettingDialog`: open setting dialog
+- `Flow.Launcher.GetAllPlugins`: get all loaded plugins
 - `Flow.Launcher.StartLoadingBar`: start loading animation in flow launcher
 - `Flow.Launcher.StopLoadingBar`: stop loading animation in flow launcher
-- `Flow.Launcher.ReloadPlugins`: reload all flow launcher plugins
+- `Flow.Launcher.ReloadAllPluginData`: reload all flow launcher plugins
 
 ## JSON RPC Formating
 
